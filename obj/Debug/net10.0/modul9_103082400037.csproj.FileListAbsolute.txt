@@ -35,3 +35,4 @@ D:\Kuliah\Semester 4\Konstruksi Perangkat Lunak\modul9_103082400037\modul9_10308
 D:\Kuliah\Semester 4\Konstruksi Perangkat Lunak\modul9_103082400037\modul9_103082400037\obj\Debug\net10.0\modul9_103082400037.pdb
 D:\Kuliah\Semester 4\Konstruksi Perangkat Lunak\modul9_103082400037\modul9_103082400037\obj\Debug\net10.0\modul9_103082400037.genruntimeconfig.cache
 D:\Kuliah\Semester 4\Konstruksi Perangkat Lunak\modul9_103082400037\modul9_103082400037\obj\Debug\net10.0\ref\modul9_103082400037.dll
+D:\Kuliah\Semester 4\Konstruksi Perangkat Lunak\modul9_103082400037\modul9_103082400037\obj\Debug\net10.0\modul9_103082400037.sourcelink.json
